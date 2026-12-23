@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project UDAAN | Visual Management Dashboard & BI Spec</title>
+<style>
+  :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --accent:#0f766e; --warn:#b45309; --bad:#b91c1c; --line:#e2e8f0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+  .wrap { max-width:960px; margin:0 auto; padding:20px 16px 48px; }
+  header { background:linear-gradient(135deg,#0f172a,#0f766e); color:#fff; padding:24px 20px; border-radius:14px; margin-bottom:18px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:13px; }
+  .badge { display:inline-block; background:rgba(255,255,255,.18); padding:3px 9px; border-radius:99px; font-size:11px; margin-top:10px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin-bottom:18px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .kpi .lbl { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  .kpi .val { font-size:22px; font-weight:700; margin:4px 0 2px; }
+  .kpi .sub { font-size:12px; color:var(--muted); }
+  .bad { color:var(--bad); }
+  .good { color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:16px; overflow-x:auto; }
+  .card h2 { margin:0 0 10px; font-size:16px; }
+  .card p.note { font-size:12px; color:var(--muted); margin:6px 0 0; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th, td { padding:8px 9px; border-bottom:1px solid var(--line); text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  th { background:#f1f5f9; font-weight:600; color:#334155; }
+  svg { width:100%; height:auto; display:block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Project UDAAN — Executive BI Dashboard</h1>
+    <p>Udaan Foods &amp; Beverages Ltd. | Trailing 12 Months: Dec 2025 – Nov 2026 | All figures in BDT Crore</p>
+    <span class="badge">STATIC VISUAL DASHBOARD (Simulated Data • 47/47 SQLite Checks PASS)</span>
+  </header>
+
+  <div class="grid">
+    <div class="kpi"><div class="lbl">TTM Net Sales</div><div class="val">600.32 cr</div><div class="sub">FY24-25: 601.16 cr (-0.1%)</div></div>
+    <div class="kpi"><div class="lbl">TTM EBIT Margin</div><div class="val bad">3.47%</div><div class="sub">20.85 cr (FY24-25: 8.69%)</div></div>
+    <div class="kpi"><div class="lbl">TTM Free Cash Flow</div><div class="val bad">6.38 cr</div><div class="sub">FY24-25: 19.18 cr (-66.7%)</div></div>
+    <div class="kpi"><div class="lbl">CCC (13-Point Avg)</div><div class="val">53.8 days</div><div class="sub">DSO 23.0 | DIO 54.3 | DPO 23.5</div></div>
+    <div class="kpi"><div class="lbl">OTIF Service Rate</div><div class="val">81.79%</div><div class="sub">11,229 avg active outlets/mo</div></div>
+  </div>
+
+  <div class="card">
+    <h2>Monthly Operating Profit (EBIT, BDT Cr) — Margin Squeeze Trend (Jul 2024 – Nov 2026)</h2>
+    <svg viewBox="0 0 720 220" role="img" aria-label="Monthly EBIT trend">
+      <line x1="44" y1="186.0" x2="702" y2="186.0" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+      <polyline fill="none" stroke="#b91c1c" stroke-width="2.5" points="44.0,49.3 67.5,52.7 91.0,52.7 114.5,44.4 138.0,56.1 161.5,59.2 185.0,72.2 208.5,71.6 232.0,39.9 255.5,87.2 279.0,84.1 302.5,83.2 326.0,108.1 349.5,114.7 373.0,111.0 396.5,97.7 420.0,106.2 443.5,109.6 467.0,123.7 490.5,108.7 514.0,92.9 537.5,136.7 561.0,122.6 584.5,145.5 608.0,153.7 631.5,161.4 655.0,164.2 678.5,155.1 702.0,167.6"/>
+      <text x="44" y="20" font-size="10" fill="#b91c1c">EBIT (BDT Cr)</text>
+      <text x="44.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">24-07</text><text x="138.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">24-11</text><text x="232.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">25-03</text><text x="326.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">25-07</text><text x="420.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">25-11</text><text x="514.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">26-03</text><text x="608.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">26-07</text><text x="702.0" y="210" font-size="9" fill="#64748b" text-anchor="middle">26-11</text>
+    </svg>
+    <p class="note">Net Sales stayed near BDT 50 cr/month (range 46.8–56.3 cr), while EBIT slid steadily under material inflation and rising trade discounts.</p>
+  </div>
+
+  <div class="card">
+    <h2>Gazipur Plant — Line Capacity Utilisation (TTM, Equivalent Cases)</h2>
+    <svg viewBox="0 0 680 200" role="img" aria-label="Line capacity utilisation">
+      
+    <text x="0" y="40" font-size="11" font-weight="600" fill="#1e293b">L01_BISCUITS</text>
+    <rect x="125" y="26" width="380" height="20" rx="4" fill="#e2e8f0"/>
+    <rect x="125" y="26" width="226.5" height="20" rx="4" fill="#0f766e"/>
+    <line x1="418.7" y1="23" x2="418.7" y2="49" stroke="#0f172a" stroke-width="2"/>
+    <text x="515" y="40" font-size="11" fill="#334155">Avg 59.6% | Peak 77.3%</text>
+    
+    <text x="0" y="82" font-size="11" font-weight="600" fill="#1e293b">L02_SNACKS</text>
+    <rect x="125" y="68" width="380" height="20" rx="4" fill="#e2e8f0"/>
+    <rect x="125" y="68" width="282.3" height="20" rx="4" fill="#0f766e"/>
+    <line x1="469.7" y1="65" x2="469.7" y2="91" stroke="#0f172a" stroke-width="2"/>
+    <text x="515" y="82" font-size="11" fill="#334155">Avg 74.3% | Peak 90.7%</text>
+    
+    <text x="0" y="124" font-size="11" font-weight="600" fill="#1e293b">L03_NOODLES</text>
+    <rect x="125" y="110" width="380" height="20" rx="4" fill="#e2e8f0"/>
+    <rect x="125" y="110" width="301.3" height="20" rx="4" fill="#d97706"/>
+    <line x1="465.5" y1="107" x2="465.5" y2="133" stroke="#0f172a" stroke-width="2"/>
+    <text x="515" y="124" font-size="11" fill="#334155">Avg 79.3% | Peak 89.6%</text>
+    
+    <text x="0" y="166" font-size="11" font-weight="600" fill="#1e293b">L04_BEVERAGES</text>
+    <rect x="125" y="152" width="380" height="20" rx="4" fill="#e2e8f0"/>
+    <rect x="125" y="152" width="380.0" height="20" rx="4" fill="#dc2626"/>
+    <line x1="505.0" y1="149" x2="505.0" y2="175" stroke="#0f172a" stroke-width="2"/>
+    <text x="515" y="166" font-size="11" fill="#334155">Avg 100.0% | Peak 100.0%</text>
+    
+    </svg>
+    <p class="note">Black vertical marker shows peak monthly utilisation. <strong>L04_BEVERAGES</strong> hit 100.0% every month, driving stockouts and -8.55% continuing-SKU volume drop YTD.</p>
+  </div>
+
+  <div class="card">
+    <h2>Distributor Tier Economics (TTM Dec 2025 – Nov 2026)</h2>
+    <table>
+      <tr><th>Tier</th><th>Dist.</th><th>Net Sales (Cr)</th><th>DSO (d)</th><th>Bad Debt (Lakh)</th><th>BD % Credit</th><th>OTIF %</th><th>Avg Outlets/Mo</th></tr>
+      <tr><td><strong>Strong</strong></td><td>37</td><td>257.35</td><td>21.5</td><td>21.88</td><td>0.10%</td><td>83.42%</td><td>5,045</td></tr><tr><td><strong>Avg</strong></td><td>53</td><td>256.22</td><td>23.4</td><td>39.20</td><td>0.18%</td><td>83.33%</td><td>4,671</td></tr><tr><td><strong>Weak</strong></td><td>30</td><td>86.75</td><td>26.4</td><td>39.43</td><td>0.53%</td><td>74.86%</td><td>1,513</td></tr>
+    </table>
+    <p class="note">30 Weak-tier distributors contribute 14.5% of sales but account for 39.2% of total bad-debt write-offs (39.43 of 100.51 lakh).</p>
+  </div>
+
+  <div class="card">
+    <h2>FY2027-28 Illustrative Scenario Projections (Anchored to TTM Baseline)</h2>
+    <table>
+      <tr><th>Scenario</th><th>Infl.</th><th>Vol.</th><th>Pass-Thru</th><th>Net Sales (Cr)</th><th>EBIT (Cr)</th><th>EBIT %</th><th>Cash Released (Cr)</th><th>Int. Saved (Cr)</th></tr>
+      <tr><td><strong>Base</strong></td><td>+0%</td><td>+0%</td><td>0%</td><td>600.32</td><td>20.85</td><td>3.47%</td><td>0.00</td><td>0.00</td></tr><tr><td><strong>Downside</strong></td><td>+10%</td><td>-5%</td><td>50%</td><td>590.14</td><td>-5.76</td><td>-0.98%</td><td>-6.87</td><td>-0.93</td></tr><tr><td><strong>Management Plan</strong></td><td>+5%</td><td>+0%</td><td>50%</td><td>610.76</td><td>10.41</td><td>1.70%</td><td>20.09</td><td>2.71</td></tr><tr><td><strong>Stress</strong></td><td>+15%</td><td>-10%</td><td>0%</td><td>540.29</td><td>-48.89</td><td>-9.05%</td><td>-6.29</td><td>-0.85</td></tr>
+    </table>
+    <p class="note">Scenarios are illustrative stress tests, not forecasts or actual FY2027-28 results. Cash release is a one-time working-capital gain on scenario-adjusted daily flows.</p>
+  </div>
+
+  <div class="card">
+    <h2>Power BI-Ready Star Schema &amp; Interactive Google Sheets Build Spec</h2>
+    <table>
+      <tr><th>Layer</th><th>Tables / Measures</th><th>Android Implementation</th></tr>
+      <tr><td><strong>Dimensions</strong></td><td><code>dim_month</code>, <code>dim_region</code>, <code>dim_sku</code>, <code>dim_distributor</code></td><td>Keep in dedicated sheets; never merge with raw facts</td></tr>
+      <tr><td><strong>Bridge</strong></td><td><code>bridge_sku_material</code> (200 rows)</td><td>Join inside SQLite Online before importing summaries</td></tr>
+      <tr><td><strong>Facts (9)</strong></td><td>Sales SKU/Dist, Dist-Month, Inventory, Materials, Production, Costs, Finance</td><td>Run Queries 2–11 in SQLite Online; import compact CSVs to Sheets</td></tr>
+      <tr><td><strong>Slicers / Filters</strong></td><td><code>fiscal_year</code>, <code>category</code>, <code>region_name</code>, <code>tier</code></td><td>Google Sheets dropdown cells feeding <code>SUMIFS</code> + charts</td></tr>
+    </table>
+    <p class="note"><em>Honest disclosure:</em> This HTML page is a static visual dashboard built from verified SQLite outputs. Interactive filtering runs inside Google Sheets (Android) or Power BI Desktop if later opened on a PC.</p>
+  </div>
+</div>
+</body>
+</html>
