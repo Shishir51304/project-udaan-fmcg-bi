@@ -20,5 +20,5 @@
 - `Project_Udaan_Management_Report.md` — Full executive management report
 - `Project_Udaan_Executive_Presentation.md` — 14-slide consulting deck blueprint
 
-## Tools Used (100% Android Smartphone Workflow)
-Gemini • SQLite Online (Chrome) • Google Sheets • Google Docs • Google Slides / Canva
+## Tools Used 
+Excel • Power BI • Gemini • SQLite Online (Chrome) • Google Sheets • Google Docs • Google Slides
